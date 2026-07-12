@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+.common-btn {
+    background-color: #1a0f71;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+}
+.common-btn:hover{
+    background-color: #1a2fa8;
+}
+.outline-btn {
+    background-color: #eae9e7;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+.navul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+
+.banner{
+    text-align: center;
+    align-content: center;
+    color: white;
+    background-image:  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 10px auto;
+}
+.overlay{
+    text-align: center;
+    color: white;
+}
+.banner h1{
+    font-size: 70px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+.banner p{
+    
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 150px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+
+.meet{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.matrix{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.enroll{
+    text-align: center;
+}
+
+
+ .pricing{
+    display: flex;
+    justify-content: space-around;
+ }
+ .footer{
+    display: flex;
+    justify-content: space-between;
+ }
+ .copyright{
+    text-align: center;
+ }
