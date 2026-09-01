@@ -20,8 +20,6 @@ The website provides information about the conference, featured speakers, ticket
 
 ## 📦 Dependencies
 
-This project does not use any JavaScript frameworks or npm packages.
-
 External resources used:
 
 - Google Fonts
